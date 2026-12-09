@@ -1,0 +1,11 @@
+name: b3-rt
+display_name: Runtime fixture (claude-model)
+description: Release-test fixture. A template whose only purpose is its runtime block.
+version: "1.0.0"
+
+runtime:
+  model: claude-sonnet-4-6
+
+resources:
+  cpu: "1"
+  memory: "2g"
